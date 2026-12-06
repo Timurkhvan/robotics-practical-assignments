@@ -1,0 +1,218 @@
+[
+  {
+    "name": "\u043e\u0431\u044b\u0447\u043d\u044b\u0435 \u0443\u0441\u043b\u043e\u0432\u0438\u044f",
+    "cube_x": null,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1419.4732141673564
+  },
+  {
+    "name": "\u0441\u043c\u0435\u0449\u0435\u043d\u0438\u0435 \u043a\u0443\u0431\u0438\u043a\u0430",
+    "cube_x": 0.15,
+    "cube_y": 0.1,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 217.70636145174504
+  },
+  {
+    "name": "\u0448\u0443\u043c 0.05",
+    "cube_x": null,
+    "cube_y": null,
+    "obs_noise": 0.05,
+    "grasps": 1,
+    "successes": 0,
+    "mean_reward": 511.53356676101686
+  },
+  {
+    "name": "\u043a\u0443\u0431\u0438\u043a x=0.2, y=0.10",
+    "cube_x": 0.2,
+    "cube_y": 0.1,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 224.70791088938714
+  },
+  {
+    "name": "\u043a\u0443\u0431\u0438\u043a x=0.25, y=0.10",
+    "cube_x": 0.25,
+    "cube_y": 0.1,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 211.5859264522791
+  },
+  {
+    "name": "\u043a\u0443\u0431\u0438\u043a x=0.3, y=0.10",
+    "cube_x": 0.3,
+    "cube_y": 0.1,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 197.6171481668949
+  },
+  {
+    "name": "\u043a\u0443\u0431\u0438\u043a x=0.35, y=0.10",
+    "cube_x": 0.35,
+    "cube_y": 0.1,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 262.7271422009915
+  },
+  {
+    "name": "\u0448\u0443\u043c 0.01",
+    "cube_x": null,
+    "cube_y": null,
+    "obs_noise": 0.01,
+    "grasps": 10,
+    "successes": 9,
+    "mean_reward": 1242.066727155447
+  },
+  {
+    "name": "\u0448\u0443\u043c 0.02",
+    "cube_x": null,
+    "cube_y": null,
+    "obs_noise": 0.02,
+    "grasps": 10,
+    "successes": 8,
+    "mean_reward": 1186.538027715683
+  },
+  {
+    "name": "\u0448\u0443\u043c 0.03",
+    "cube_x": null,
+    "cube_y": null,
+    "obs_noise": 0.03,
+    "grasps": 6,
+    "successes": 2,
+    "mean_reward": 631.6021846234798
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.609, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.609,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1362.3398099720478
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.559, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.559,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1544.9405566334724
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.509, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.509,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1449.3076858103275
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.459, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.459,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1228.7943552970887
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.659, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.659,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1536.524731194973
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.709, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.709,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1505.7128694415092
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.759, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.759,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1391.6576136887074
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.809, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.809,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1413.414204186201
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.859, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.859,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1322.3741242825986
+  },
+  {
+    "name": "\u0442\u043e\u043b\u044c\u043a\u043e X=0.909, Y \u043e\u0431\u044b\u0447\u043d\u044b\u0439",
+    "cube_x": 0.909,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 7,
+    "successes": 7,
+    "mean_reward": 715.2411933124065
+  },
+  {
+    "name": "\u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u0435 X=0.959",
+    "cube_x": 0.959,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 319.10901592969896
+  },
+  {
+    "name": "\u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u0435 X=0.934",
+    "cube_x": 0.934,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 396.2267752170563
+  },
+  {
+    "name": "\u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u0435 X=0.9215",
+    "cube_x": 0.9215,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 2,
+    "successes": 0,
+    "mean_reward": 461.3294982433319
+  },
+  {
+    "name": "\u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u0435 X=0.91525",
+    "cube_x": 0.91525,
+    "cube_y": null,
+    "obs_noise": 0.0,
+    "grasps": 4,
+    "successes": 2,
+    "mean_reward": 548.8706762731075
+  }
+]
